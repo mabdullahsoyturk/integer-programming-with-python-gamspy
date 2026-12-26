@@ -1,0 +1,150 @@
+{
+ "supply": {
+  "Garfield": 150,
+  "Odie": 225,
+  "Pikachu": 200,
+  "Walter": 100
+ },
+ "demand": {
+  "SuperStore": 50,
+  "Woolmart": 100,
+  "Starbucklers": 50,
+  "Castco": 125,
+  "McRonalds": 100,
+  "BurgerQueen": 75
+ },
+ "lanes": [
+  [
+   "Garfield",
+   "SuperStore",
+   1.26
+  ],
+  [
+   "Garfield",
+   "Woolmart",
+   1.69
+  ],
+  [
+   "Garfield",
+   "Starbucklers",
+   1.31
+  ],
+  [
+   "Garfield",
+   "Castco",
+   1.64
+  ],
+  [
+   "Garfield",
+   "McRonalds",
+   1.41
+  ],
+  [
+   "Garfield",
+   "BurgerQueen",
+   1.78
+  ],
+  [
+   "Odie",
+   "SuperStore",
+   2.12
+  ],
+  [
+   "Odie",
+   "Woolmart",
+   1.41
+  ],
+  [
+   "Odie",
+   "Starbucklers",
+   1.34
+  ],
+  [
+   "Odie",
+   "Castco",
+   1.91
+  ],
+  [
+   "Odie",
+   "McRonalds",
+   1.96
+  ],
+  [
+   "Odie",
+   "BurgerQueen",
+   1.75
+  ],
+  [
+   "Pikachu",
+   "SuperStore",
+   1.77
+  ],
+  [
+   "Pikachu",
+   "Woolmart",
+   1.36
+  ],
+  [
+   "Pikachu",
+   "Starbucklers",
+   1.86
+  ],
+  [
+   "Pikachu",
+   "Castco",
+   2.11
+  ],
+  [
+   "Pikachu",
+   "McRonalds",
+   1.71
+  ],
+  [
+   "Pikachu",
+   "BurgerQueen",
+   2.17
+  ],
+  [
+   "Walter",
+   "SuperStore",
+   1.72
+  ],
+  [
+   "Walter",
+   "Woolmart",
+   2.05
+  ],
+  [
+   "Walter",
+   "Starbucklers",
+   2.23
+  ],
+  [
+   "Walter",
+   "Castco",
+   1.95
+  ],
+  [
+   "Walter",
+   "McRonalds",
+   2.08
+  ],
+  [
+   "Walter",
+   "BurgerQueen",
+   2.19
+  ]
+ ],
+ "modes": {
+  "truck": {
+   "size": 20,
+   "initial_cost": 15,
+   "unit_factor": 1.0
+  },
+  "rail": {
+   "size": 90,
+   "initial_cost": 50,
+   "unit_factor": 0.8
+  }
+ }
+}
